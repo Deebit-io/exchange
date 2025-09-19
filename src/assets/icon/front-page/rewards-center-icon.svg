@@ -1,0 +1,14 @@
+<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Phosphoricons line" clip-path="url(#clip0_44813_2104)">
+<path id="Vector" d="M21 7.5H4.5C4.08579 7.5 3.75 7.83579 3.75 8.25V11.25C3.75 11.6642 4.08579 12 4.5 12H21C21.4142 12 21.75 11.6642 21.75 11.25V8.25C21.75 7.83579 21.4142 7.5 21 7.5Z" stroke="#F7F7FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_2" d="M20.25 12V18.75C20.25 18.9489 20.171 19.1397 20.0303 19.2803C19.8897 19.421 19.6989 19.5 19.5 19.5H6C5.80109 19.5 5.61032 19.421 5.46967 19.2803C5.32902 19.1397 5.25 18.9489 5.25 18.75V12" stroke="#F7F7FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_3" d="M12.75 7.5V19.5" stroke="#F7F7FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_4" d="M17.3241 2.92619C18.1997 3.80182 18.2512 5.27557 17.3241 6.09682C15.7387 7.50026 12.75 7.50026 12.75 7.50026C12.75 7.50026 12.75 4.51151 14.1562 2.92619C14.9747 1.99901 16.4484 2.05057 17.3241 2.92619Z" stroke="#305AF3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_5" d="M8.17619 2.92619C7.30057 3.80182 7.24901 5.27557 8.17619 6.09682C9.76151 7.50026 12.7503 7.50026 12.7503 7.50026C12.7503 7.50026 12.7503 4.51151 11.344 2.92619C10.5256 1.99901 9.05182 2.05057 8.17619 2.92619Z" stroke="#305AF3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_44813_2104">
+<rect width="24" height="24" fill="white" transform="translate(0.75)"/>
+</clipPath>
+</defs>
+</svg>

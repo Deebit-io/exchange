@@ -1,0 +1,553 @@
+@use './base.scss';
+@use './light.scss';
+@use './dark.scss';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 针对Chromium内核浏览器 */
+/* 设置滚动条的宽度和颜色 */
+
+/* 设置滚动条滑块的颜色 */
+::-webkit-scrollbar-thumb {
+	background-color: var(--color-border-strong) !important;
+}
+
+@layer base {
+	html {
+		@apply text-base text-black font-regular;
+		background: var(--color-background-primary) !important;
+
+		// /* 针对 Firefox 浏览器 */
+		// scrollbar-color: var(--color-border-strong) transparent !important; /* 设置滚动条颜色 */
+		// scrollbar-width: thin !important; /* 设置滚动条宽度 */
+	}
+}
+
+body .scroll-height-0 {
+	scrollbar-width: none;
+	&::-webkit-scrollbar {
+		display: none;
+		width: 0 !important;
+		height: 0 !important;
+	}
+}
+.editor code {
+	white-space: normal;
+	word-wrap: break-word;
+}
+*,
+::before,
+::after {
+	box-sizing: border-box;
+	border-width: 0;
+	border-style: solid;
+}
+
+.animate__animated {
+	animation-duration: 300ms;
+}
+
+// 文字排版样式
+
+.text-style-large-300 {
+	font-size: 64px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 72px;
+	letter-spacing: -0.02em;
+}
+.text-style-large-400 {
+	font-size: 64px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 72px;
+	letter-spacing: -0.02em;
+}
+.text-style-large-500 {
+	font-size: 64px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 72px;
+	letter-spacing: -0.02em;
+}
+.text-style-large-700 {
+	font-size: 64px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 72px;
+	letter-spacing: -0.02em;
+}
+.text-style-large-2-300 {
+	font-size: 56px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 64px;
+	letter-spacing: -0.02em;
+}
+.text-style-large-2-400 {
+	font-size: 56px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 64px;
+	letter-spacing: -0.02em;
+}
+.text-style-large-2-500 {
+	font-size: 56px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 64px;
+	letter-spacing: -0.02em;
+}
+.text-style-large-2-700 {
+	font-size: 56px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 64px;
+	letter-spacing: -0.02em;
+}
+.text-style-h-1-300 {
+	font-size: 48px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 56px;
+	letter-spacing: -0.02em;
+}
+.text-style-h-1-400 {
+	font-size: 48px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 56px;
+	letter-spacing: -0.02em;
+}
+.text-style-h-1-500 {
+	font-size: 48px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 56px;
+	letter-spacing: -0.02em;
+}
+.text-style-h-1-700 {
+	font-size: 48px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 56px;
+	letter-spacing: -0.02em;
+}
+.text-style-h-2-300 {
+	font-size: 40px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 48px;
+	letter-spacing: -0.02em;
+}
+.text-style-h-2-400 {
+	font-size: 40px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 48px;
+	letter-spacing: -0.02em;
+}
+.text-style-h-2-500 {
+	font-size: 40px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 48px;
+	letter-spacing: -0.02em;
+}
+.text-style-h-2-700 {
+	font-size: 40px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 48px;
+	letter-spacing: -0.02em;
+}
+.text-style-h-3-300 {
+	font-size: 32px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 40px;
+}
+.text-style-h-3-400 {
+	font-size: 32px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 40px;
+}
+.text-style-h-3-500 {
+	font-size: 32px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 40px;
+}
+.text-style-h-3-700 {
+	font-size: 32px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 40px;
+}
+.text-style-h-4-300 {
+	font-size: 24px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 32px;
+}
+.text-style-h-4-400 {
+	font-size: 24px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 32px;
+}
+.text-style-h-4-500 {
+	font-size: 24px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 32px;
+}
+.text-style-h-4-600 {
+	font-size: 24px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 32px;
+}
+.text-style-h-4-700 {
+	font-size: 24px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 32px;
+}
+.text-style-h-5-300 {
+	font-size: 20px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-h-5-400 {
+	font-size: 20px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-h-5-500 {
+	font-size: 20px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-h-5-700 {
+	font-size: 20px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-h-6-300 {
+	font-size: 18px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-h-6-400 {
+	font-size: 18px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-h-6-500 {
+	font-size: 18px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-h-6-700 {
+	font-size: 18px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-body-300 {
+	font-size: 16px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-body-400 {
+	font-size: 16px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-body-500 {
+	font-size: 16px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-body2-500 {
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-size: 15px;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-body-600 {
+	font-size: 16px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 600;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-body-700 {
+	font-size: 16px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-body-2-300 {
+	font-size: 15px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-body-2-400 {
+	font-size: 15px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-body-2-500 {
+	font-size: 15px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-body-2-700 {
+	font-size: 15px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 24px;
+}
+.text-style-medium-300 {
+	font-size: 14px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 20px;
+}
+.text-style-medium-400 {
+	font-size: 14px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 20px;
+}
+.text-style-medium-400-underline {
+	font-size: 14px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 20px;
+	text-decoration: underline;
+	text-transform: none;
+}
+.text-style-medium-500 {
+	font-size: 14px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 20px;
+}
+.text-style-medium-700 {
+	font-size: 14px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 20px;
+}
+.text-style-medium-2-300 {
+	font-size: 13px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 20px;
+}
+.text-style-medium-2-400 {
+	font-size: 13px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 20px;
+}
+.text-style-medium-2-400-underline {
+	font-size: 13px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 20px;
+	text-decoration: underline;
+	text-transform: none;
+}
+.text-style-medium-2-500 {
+	font-size: 13px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 20px;
+}
+.text-style-medium-2-700 {
+	font-size: 13px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 20px;
+}
+.text-style-small-300 {
+	font-size: 12px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 16px;
+}
+.text-style-small-400 {
+	font-size: 12px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 16px;
+}
+.text-style-small-400-underline {
+	font-size: 12px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 16px;
+	text-decoration: underline;
+	text-transform: none;
+}
+.text-style-small-500 {
+	font-size: 12px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 16px;
+}
+.text-style-small-600 {
+	font-size: 12px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 16px;
+	font-weight: 600;
+}
+.text-style-small-700 {
+	font-size: 12px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 16px;
+}
+.text-style-small-2-300 {
+	font-size: 11px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 12px;
+}
+.text-style-small-2-400 {
+	font-size: 11px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 12px;
+}
+.text-style-small-2-400-underline {
+	font-size: 11px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 12px;
+	text-decoration: underline;
+	text-transform: none;
+}
+.text-style-small-2-500 {
+	font-size: 11px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 12px;
+}
+.text-style-small-2-700 {
+	font-size: 11px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 12px;
+}
+.text-style-small-3-300 {
+	font-size: 10px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 12px;
+}
+.text-style-small-3-400 {
+	font-size: 10px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 12px;
+}
+.text-style-small-3-500 {
+	font-size: 10px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 12px;
+}
+.text-style-small-3-700 {
+	font-size: 10px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 12px;
+}
+.text-style-small-4-300 {
+	font-size: 8px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Light', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 12px;
+}
+.text-style-small-4-400 {
+	font-size: 8px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Regular', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 12px;
+}
+.text-style-small-4-500 {
+	font-size: 8px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Medium', 'Arial', sans-serif;
+	font-style: normal;
+	line-height: 12px;
+}
+
+.text-style-small-4-700 {
+	font-size: 8px;
+	font-family: 'Roboto', 'HarmonyOS Sans SC Bold', 'Arial', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+	line-height: 12px;
+}
+// 隐藏 google 小图标
+.grecaptcha-badge {
+	visibility: hidden !important;
+}
+.z-200 {
+	z-index: 200;
+}
+
+.topic-suggestion-container,
+.mention-suggestion-container {
+	transform: translate(-9999px, -9999px);
+	// n-modal 中使用
+	z-index: 3000;
+}
+
+.text-always-black.bg-function-brand,
+.text-always-black.bg-text-brand {
+	color: var(--color-always-white);
+}
+
+.text-underline-dashed {
+	text-decoration: underline 1px dashed var(--color-text-tertiary);
+	text-underline-offset: 0.3em;
+}

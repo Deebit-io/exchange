@@ -1,0 +1,179 @@
+stages:
+#   - eslint
+#   - compile
+#   - checkAndCreateECRRepository
+#   - buildImage
+#   - switchToBranchingEKS
+#   - deploy
+#   - restart
+#   - purge_cache
+#   - notify_lark # add notification stage, this stage name is defined in project ci-project
+# workflow:
+#   rules:
+#     - if: '$CI_COMMIT_BRANCH == "dev" || $CI_COMMIT_BRANCH == "test"'
+## include the notification jobs
+include:
+  - project: 'cicd/ci-project'
+    ref: 'main'
+    file: 'notifications/lark.yaml'
+##### OPTIONAL BLOCKS
+# attend variables for jobs here so we can update by projects
+notify_lark_on_fail:
+  stage: notify_lark
+  variables:
+    # add variables  LARK_WEBHOOK_URL here just in case sending notification via other bot, using the bot configured in ci-project by default
+    LARK_WEBHOOK_URL: "https://open.larksuite.com/open-apis/bot/v2/hook/2231bc16-0214-4ea9-b361-6009ce44b389"
+    STATUS: 'FAILED'
+
+  tags:
+    - frontend
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "dev"'
+      when: on_failure
+    - if: '$CI_COMMIT_BRANCH == "test"'
+      when: on_failure
+    - if: '$CI_COMMIT_BRANCH == "pre"'
+      when: on_failure
+notify_lark_on_success:
+  stage: notify_lark
+  variables:
+    # add variables  LARK_WEBHOOK_URL here just in case sending notification via other bot, using the bot configured in ci-project by default
+
+    LARK_WEBHOOK_URL: "https://open.larksuite.com/open-apis/bot/v2/hook/2231bc16-0214-4ea9-b361-6009ce44b389"
+    STATUS: 'SUCCESS'
+
+  tags:
+    - frontend
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "dev"'
+      when: on_success
+    - if: '$CI_COMMIT_BRANCH == "test"'
+      when: on_success
+    - if: '$CI_COMMIT_BRANCH == "pre"'
+      when: on_success
+##### OPTIONAL BLOCKS ######
+
+before_script:
+  - export BUILDTIME=$(date -d "$CI_COMMIT_TIMESTAMP" +'%Y%m%d%H%M')
+
+
+eslint_job:
+  stage: eslint
+  script:
+    #    - export PATH=${NODE_HOME}/bin:$PATH
+    - npm -v
+    - npm install
+    - npm run lint
+  tags:
+    - frontend
+  only:
+    - dev
+    - test
+    - pre
+
+variables:
+  SERVICE_NAME: "exchange-vue-server-ex"
+  IMG_REPO: "swr.ap-southeast-3.myhuaweicloud.com/tradevert"
+  NODE_HOME: "/data/node18.18.0"
+  REGION: "ap-northeast-1"
+
+compile:
+  stage: compile
+  script:
+    - export PATH=${NODE_HOME}/bin:$PATH
+    - npm install #eslint_job已经执行过npm install了
+    - npm run vite:${CI_COMMIT_REF_SLUG}
+    - chmod -R 777 ./*
+  cache:
+    key:
+      files:
+        - package-lock.json
+    paths:
+      - node_modules
+  artifacts:
+    paths:
+      - ./dist
+  tags:
+    - frontend
+  only:
+    - dev
+    - test
+    - pre
+
+# only works for aws ecr
+#checkAndCreateECRRepository:
+#  stage: checkAndCreateECRRepository
+#  script:
+#    - aws ecr describe-repositories --repository-names ${SERVICE_NAME} --region ${REGION} || aws ecr create-repository --repository-name ${SERVICE_NAME} --region ${REGION}
+#  tags:
+#    - frontend
+#  rules:
+#    - if: '$CI_COMMIT_BRANCH =~ /^(dev|test|pre)$/'
+
+buildImage:
+  stage: buildImage
+  script:
+    - docker build -t ${IMG_REPO}/${SERVICE_NAME}:${CI_COMMIT_REF_NAME}-${CI_COMMIT_SHORT_SHA}-${BUILDTIME}-${CI_PIPELINE_ID} .
+    - docker push ${IMG_REPO}/${SERVICE_NAME}:${CI_COMMIT_REF_NAME}-${CI_COMMIT_SHORT_SHA}-${BUILDTIME}-${CI_PIPELINE_ID}
+  tags:
+    - frontend
+  only:
+    - dev
+    - test
+    - pre
+
+# switchToBranchingEKS:
+#   stage: switchToBranchingEKS
+#   script:
+#     - cp $HOME/.kube/${CI_COMMIT_REF_NAME}/config $HOME/.kube
+#     - kubectl config view
+#   tags:
+#     - frontend
+#   only:
+#     - dev
+#     - test
+
+deploy:
+  stage: deploy
+  script:
+    - cp $HOME/.kube/${CI_COMMIT_REF_NAME}/config $HOME/.kube
+    - kubectl config view
+
+    - kubectl --insecure-skip-tls-verify set image deployment/${SERVICE_NAME} ${SERVICE_NAME}=${IMG_REPO}/${SERVICE_NAME}:${CI_COMMIT_REF_NAME}-${CI_COMMIT_SHORT_SHA}-${BUILDTIME}-${CI_PIPELINE_ID} -n default
+    - echo "最新创建pod的ID号是："
+    - kubectl --insecure-skip-tls-verify get pods --sort-by=.metadata.creationTimestamp -n default | tail -n 1
+  tags:
+    - frontend
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "dev"'
+    - if: '$CI_COMMIT_BRANCH == "test"'
+    - if: '$CI_COMMIT_BRANCH == "pre"'
+      when: manual
+
+
+restart:
+  stage: restart
+  script:
+    - kubectl --insecure-skip-tls-verify rollout restart -n default deployment ${SERVICE_NAME}
+    - echo "最新创建pod的ID号是："
+    - kubectl --insecure-skip-tls-verify get pods --sort-by=.metadata.creationTimestamp -n default | tail -n 1
+  tags:
+    - frontend    
+  when: manual
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "dev"'
+    - if: '$CI_COMMIT_BRANCH == "test"'
+    - if: '$CI_COMMIT_BRANCH == "pre"'
+
+purge_cache:
+  stage: purge_cache
+  script:
+    - |
+      curl -X POST "https://api.cloudflare.com/client/v4/zones/${CLOUDFLARE_ZONE_ID}/purge_cache" -H "Authorization: Bearer ${CLOUDFLARE_PURGE_CACHE_TOKEN}" -H "Content-Type: application/json" -d "{\"hosts\": [\"www-${CI_COMMIT_BRANCH}.tradevert.co\"]}"
+  tags:
+    - frontend
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "dev"'
+    - if: '$CI_COMMIT_BRANCH == "test"'
+    - if: '$CI_COMMIT_BRANCH == "pre"'
+         

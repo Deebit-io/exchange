@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="https://unpkg.com/vconsole@3.15.1/dist/vconsole.min.js"></script>
+    <button id="btn" style="font-size: 2.5em">通过javascriptChannels向flutter传递参数</button>
+    <script type="text/javascript">
+        var vConsole = new window.VConsole();
+        var btn = document.getElementById("btn");
+        btn.addEventListener('click', function () {
+            console.log('🚀 ~ TitleContent', TitleContent);
+           //通过注册的hiPop channel向flutter发送消息
+           TitleContent.postMessage("Hi Pop");
+        }, false)
+    </script>
+</body>
+</html>

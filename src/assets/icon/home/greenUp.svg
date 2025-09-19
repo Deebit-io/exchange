@@ -1,0 +1,12 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="30" cy="30" r="30" fill="#084D19"/>
+<g clip-path="url(#clip0_27955_4212)">
+<path d="M30 38.25L30 21.75" stroke="#2EBD85" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36.75 28.5L30 21.75L23.25 28.5" stroke="#2EBD85" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_27955_4212">
+<rect width="24" height="24" fill="white" transform="matrix(-1 0 0 -1 42 42)"/>
+</clipPath>
+</defs>
+</svg>

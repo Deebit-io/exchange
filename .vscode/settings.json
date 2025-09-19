@@ -1,0 +1,26 @@
+{
+	"i18n-ally.displayLanguage": "el_GR",
+	"i18n-ally.localesPaths": ["src/i18n/lang"],
+	"[javascript]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[typescript]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[vue]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[javascriptreact]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[scss]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[jsonc]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"editor.stickyTabStops": false,
+	"editor.formatOnSave": true,
+	"compile-hero.disable-compile-files-on-did-save-code": true,
+	"i18n-ally.keystyle": "nested"
+}

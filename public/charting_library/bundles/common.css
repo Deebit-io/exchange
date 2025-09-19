@@ -1,0 +1,23 @@
+:root:not(.theme-dark) {
+    --color-background-primary: #ffffff;
+    --color-border-subtle: #f3f3f5;
+    /* --tv-color-toolbar-button-text-active: #d29102;
+    --themed-color-toolbar-button-text-active: #d29102; */
+}
+.theme-dark:root {
+    --color-background-primary: #161618;
+    --color-border-subtle: #252629;
+    /* --tv-color-toolbar-button-text-active: #ffb904;
+    --themed-color-toolbar-button-text-active: #ffb904; */
+}
+.inner-BfVZxb4b, .chart-page, .group-BfVZxb4b{
+    background-color: var(--color-background-primary) !important;
+}
+.drawingToolbar-BfVZxb4b{
+    border-right: 1px solid var(--color-border-subtle) !important;
+}
+.priceScaleModeButtons__button_activated-PEm49B2T{
+    color: #2EBD85 !important;
+    border-color: rgba(46, 189, 133, 0.10) !important;
+    background: rgba(46, 189, 133, 0.10) !important;
+}

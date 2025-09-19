@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+  <path d="M0 0H18C20.2091 0 22 1.79086 22 4V22L0 0Z" fill="var(--color-text-primary)"/>
+  <path d="M20.221 3.246L18.975 2L14.323 6.652L12.246 4.575L11 5.821L14.323 9.144L20.221 3.246Z" fill="var(--color-background-secondary)"/>
+</svg>

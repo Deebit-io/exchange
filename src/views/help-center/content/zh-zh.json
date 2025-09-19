@@ -1,0 +1,2897 @@
+[
+	{
+		"issueId": 1,
+		"issue": "helpCenter.text1",
+		"types": [
+			{
+				"typeId": 1,
+				"type": "helpCenter.text7",
+				"questions": [
+					{
+						"qaId": 1,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text13",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text127</p>"
+							},
+							{
+								"content": "<p>helpCenter.text128</p>"
+							},
+							{
+								"content": "<p>helpCenter.text133</p>"
+							},
+							{
+								"content": "<p>helpCenter.text134</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text129</li><li>helpCenter.text130</li><li>helpCenter.text131</li><li>helpCenter.text132</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 2,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text14",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text135</p>"
+							},
+							{
+								"content": "<p>helpCenter.text136</p>"
+							},
+							{
+								"content": "<p>helpCenter.text137</p>"
+							},
+							{
+								"content": "<p>helpCenter.text138</p>"
+							},
+							{
+								"content": "<p>helpCenter.text139</p>"
+							},
+							{
+								"content": "<p>helpCenter.text140</p>"
+							},
+							{
+								"content": "<p>helpCenter.text141</p>"
+							},
+							{
+								"content": "<p>helpCenter.text142</p>"
+							},
+							{
+								"content": "<p>helpCenter.text143</p>"
+							},
+							{
+								"content": "<p>helpCenter.text150</p>"
+							},
+							{
+								"content": "<p>helpCenter.text156</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text144</li><li>helpCenter.text145</li><li>helpCenter.text146</li><li>helpCenter.text147</li><li>helpCenter.text148</li><li>helpCenter.text149</li><li>helpCenter.text151</li><li>helpCenter.text152</li><li>helpCenter.text153</li><li>helpCenter.text154</li><li>helpCenter.text155</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 3,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text15",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text157</p>"
+							},
+							{
+								"content": "<p>helpCenter.text158</p>"
+							},
+							{
+								"content": "<p>helpCenter.text161</p>"
+							},
+							{
+								"content": "<p>helpCenter.text164</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text159</li><li>helpCenter.text160</li><li>helpCenter.text162</li><li>helpCenter.text163</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 4,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text16",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text165</p>"
+							},
+							{
+								"content": "<p>helpCenter.text239</p>"
+							},
+							{
+								"content": "<p>helpCenter.text240</p>"
+							},
+							{
+								"content": "<p>helpCenter.text241</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text166</li><li>helpCenter.text167</li><li>helpCenter.text168</li><li>helpCenter.text169</li><li>helpCenter.text170</li><li>helpCenter.text171</li><li>helpCenter.text172</li><li>helpCenter.text173</li><li>helpCenter.text174</li><li>helpCenter.text175</li><li>helpCenter.text176</li><li>helpCenter.text177</li><li>helpCenter.text178</li><li>helpCenter.text179</li><li>helpCenter.text180</li><li>helpCenter.text181</li><li>helpCenter.text182</li><li>helpCenter.text183</li><li>helpCenter.text184</li><li>helpCenter.text185</li><li>helpCenter.text186</li><li>helpCenter.text187</li><li>helpCenter.text188</li><li>helpCenter.text189</li><li>helpCenter.text190</li><li>helpCenter.text191</li><li>helpCenter.text192</li><li>helpCenter.text193</li><li>helpCenter.text194</li><li>helpCenter.text195</li><li>helpCenter.text196</li><li>helpCenter.text197</li><li>helpCenter.text198</li><li>helpCenter.text199</li><li>helpCenter.text200</li><li>helpCenter.text201</li><li>helpCenter.text202</li><li>helpCenter.text203</li><li>helpCenter.text204</li><li>helpCenter.text205</li><li>helpCenter.text206</li><li>helpCenter.text207</li><li>helpCenter.text208</li><li>helpCenter.text209</li><li>helpCenter.text210</li><li>helpCenter.text211</li><li>helpCenter.text212</li><li>helpCenter.text213</li><li>helpCenter.text214</li><li>helpCenter.text215</li><li>helpCenter.text216</li><li>helpCenter.text217</li><li>helpCenter.text218</li><li>helpCenter.text219</li><li>helpCenter.text220</li><li>helpCenter.text221</li><li>helpCenter.text222</li><li>helpCenter.text223</li><li>helpCenter.text224</li><li>helpCenter.text225</li><li>helpCenter.text226</li><li>helpCenter.text227</li><li>helpCenter.text228</li><li>helpCenter.text229</li><li>helpCenter.text230</li><li>helpCenter.text231</li><li>helpCenter.text232</li><li>helpCenter.text233</li><li>helpCenter.text234</li><li>helpCenter.text235</li><li>helpCenter.text236</li><li>helpCenter.text237</li><li>helpCenter.text238</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 5,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text17",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text242</p>"
+							},
+							{
+								"content": "<p>helpCenter.text243</p>"
+							},
+							{
+								"content": "<p>helpCenter.text416</p>"
+							},
+							{
+								"content": "<p>helpCenter.text417</p>"
+							},
+							{
+								"content": "<p>helpCenter.text418</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text244</li><li>helpCenter.text245</li><li>helpCenter.text246</li><li>helpCenter.text247</li><li>helpCenter.text248</li><li>helpCenter.text249</li><li>helpCenter.text250</li><li>helpCenter.text251</li><li>helpCenter.text252</li><li>helpCenter.text253</li><li>helpCenter.text254</li><li>helpCenter.text255</li><li>helpCenter.text256</li><li>helpCenter.text257</li><li>helpCenter.text258</li><li>helpCenter.text259</li><li>helpCenter.text260</li><li>helpCenter.text261</li><li>helpCenter.text262</li><li>helpCenter.text263</li><li>helpCenter.text264</li><li>helpCenter.text265</li><li>helpCenter.text266</li><li>helpCenter.text267</li><li>helpCenter.text268</li><li>helpCenter.text269</li><li>helpCenter.text270</li><li>helpCenter.text271</li><li>helpCenter.text272</li><li>helpCenter.text273</li><li>helpCenter.text274</li><li>helpCenter.text275</li><li>helpCenter.text276</li><li>helpCenter.text277</li><li>helpCenter.text278</li><li>helpCenter.text279</li><li>helpCenter.text280</li><li>helpCenter.text281</li><li>helpCenter.text282</li><li>helpCenter.text283</li><li>helpCenter.text284</li><li>helpCenter.text285</li><li>helpCenter.text286</li><li>helpCenter.text287</li><li>helpCenter.text288</li><li>helpCenter.text289</li><li>helpCenter.text290</li><li>helpCenter.text291</li><li>helpCenter.text292</li><li>helpCenter.text293</li><li>helpCenter.text294</li><li>helpCenter.text295</li><li>helpCenter.text296</li><li>helpCenter.text297</li><li>helpCenter.text298</li><li>helpCenter.text299</li><li>helpCenter.text300</li><li>helpCenter.text301</li><li>helpCenter.text302</li><li>helpCenter.text303</li><li>helpCenter.text304</li><li>helpCenter.text305</li><li>helpCenter.text306</li><li>helpCenter.text307</li><li>helpCenter.text308</li><li>helpCenter.text309</li><li>helpCenter.text310</li><li>helpCenter.text311</li><li>helpCenter.text312</li><li>helpCenter.text313</li><li>helpCenter.text314</li><li>helpCenter.text315</li><li>helpCenter.text316</li><li>helpCenter.text317</li><li>helpCenter.text318</li><li>helpCenter.text319</li><li>helpCenter.text320</li><li>helpCenter.text321</li><li>helpCenter.text322</li><li>helpCenter.text323</li><li>helpCenter.text324</li><li>helpCenter.text325</li><li>helpCenter.text326</li><li>helpCenter.text327</li><li>helpCenter.text328</li><li>helpCenter.text329</li><li>helpCenter.text330</li><li>helpCenter.text331</li><li>helpCenter.text332</li><li>helpCenter.text333</li><li>helpCenter.text334</li><li>helpCenter.text335</li><li>helpCenter.text336</li><li>helpCenter.text337</li><li>helpCenter.text338</li><li>helpCenter.text339</li><li>helpCenter.text340</li><li>helpCenter.text341</li><li>helpCenter.text342</li><li>helpCenter.text343</li><li>helpCenter.text344</li><li>helpCenter.text345</li><li>helpCenter.text346</li><li>helpCenter.text347</li><li>helpCenter.text348</li><li>helpCenter.text349</li><li>helpCenter.text350</li><li>helpCenter.text351</li><li>helpCenter.text352</li><li>helpCenter.text353</li><li>helpCenter.text354</li><li>helpCenter.text355</li><li>helpCenter.text356</li><li>helpCenter.text357</li><li>helpCenter.text358</li><li>helpCenter.text359</li><li>helpCenter.text360</li><li>helpCenter.text361</li><li>helpCenter.text362</li><li>helpCenter.text363</li><li>helpCenter.text364</li><li>helpCenter.text365</li><li>helpCenter.text366</li><li>helpCenter.text367</li><li>helpCenter.text368</li><li>helpCenter.text369</li><li>helpCenter.text370</li><li>helpCenter.text371</li><li>helpCenter.text372</li><li>helpCenter.text373</li><li>helpCenter.text374</li><li>helpCenter.text375</li><li>helpCenter.text376</li><li>helpCenter.text377</li><li>helpCenter.text378</li><li>helpCenter.text379</li><li>helpCenter.text380</li><li>helpCenter.text381</li><li>helpCenter.text382</li><li>helpCenter.text383</li><li>helpCenter.text384</li><li>helpCenter.text385</li><li>helpCenter.text386</li><li>helpCenter.text387</li><li>helpCenter.text388</li><li>helpCenter.text389</li><li>helpCenter.text390</li><li>helpCenter.text391</li><li>helpCenter.text392</li><li>helpCenter.text393</li><li>helpCenter.text394</li><li>helpCenter.text395</li><li>helpCenter.text396</li><li>helpCenter.text397</li><li>helpCenter.text398</li><li>helpCenter.text399</li><li>helpCenter.text400</li><li>helpCenter.text401</li><li>helpCenter.text402</li><li>helpCenter.text403</li><li>helpCenter.text404</li><li>helpCenter.text405</li><li>helpCenter.text406</li><li>helpCenter.text407</li><li>helpCenter.text408</li><li>helpCenter.text409</li><li>helpCenter.text410</li><li>helpCenter.text411</li><li>helpCenter.text412</li><li>helpCenter.text413</li><li>helpCenter.text414</li><li>helpCenter.text415</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 6,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text18",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text419</p>"
+							},
+							{
+								"content": "<p>helpCenter.text420</p>"
+							},
+							{
+								"content": "<p>helpCenter.text421</p>"
+							},
+							{
+								"content": "<p>helpCenter.text422</p>"
+							},
+							{
+								"content": "<p>helpCenter.text423</p>"
+							},
+							{
+								"content": "<p>helpCenter.text424</p>"
+							},
+							{
+								"content": "<p>helpCenter.text425</p>"
+							},
+							{
+								"content": "<p>helpCenter.text426</p>"
+							},
+							{
+								"content": "<p>helpCenter.text427</p>"
+							}
+						]
+					},
+					{
+						"qaId": 7,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text19",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text428</p>"
+							}
+						]
+					},
+					{
+						"qaId": 8,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text20",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text429</p>"
+							},
+							{
+								"content": "<p>helpCenter.text430</p>"
+							},
+							{
+								"content": "<p>helpCenter.text431</p>"
+							},
+							{
+								"content": "<p>helpCenter.text432</p>"
+							},
+							{
+								"content": "<p>helpCenter.text433</p>"
+							}
+						]
+					},
+					{
+						"qaId": 9,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text21",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text434</p>"
+							},
+							{
+								"content": "<p>helpCenter.text435</p>"
+							},
+							{
+								"content": "<p>helpCenter.text436</p>"
+							},
+							{
+								"content": "<p>helpCenter.text437</p>"
+							},
+							{
+								"content": "<p>helpCenter.text438</p>"
+							},
+							{
+								"content": "<p>helpCenter.text439</p>"
+							},
+							{
+								"content": "<p>helpCenter.text440</p>"
+							},
+							{
+								"content": "<p>helpCenter.text441</p>"
+							}
+						]
+					},
+					{
+						"qaId": 10,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text22",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text442</p>"
+							},
+							{
+								"content": "<p>helpCenter.text447</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text443</li><li>helpCenter.text444</li><li>helpCenter.text445</li><li>helpCenter.text446</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 11,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text23",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text448</p>"
+							},
+							{
+								"content": "<p>helpCenter.text454</p>"
+							},
+							{
+								"content": "<p>helpCenter.text455</p>"
+							},
+							{
+								"content": "<p>helpCenter.text456</p>"
+							},
+							{
+								"content": "<p>helpCenter.text457</p>"
+							},
+							{
+								"content": "<p>helpCenter.text458</p>"
+							},
+							{
+								"content": "<p>helpCenter.text459</p>"
+							},
+							{
+								"content": "<p>helpCenter.text460</p>"
+							},
+							{
+								"content": "<p>helpCenter.text461</p>"
+							},
+							{
+								"content": "<p>helpCenter.text462</p>"
+							},
+							{
+								"content": "<p>helpCenter.text463</p>"
+							},
+							{
+								"content": "<p>helpCenter.text469</p>"
+							},
+							{
+								"content": "<p>helpCenter.text470</p>"
+							},
+							{
+								"content": "<p>helpCenter.text476</p>"
+							},
+							{
+								"content": "<p>helpCenter.text477</p>"
+							},
+							{
+								"content": "<p>helpCenter.text486</p>"
+							},
+							{
+								"content": "<p>helpCenter.text487</p>"
+							},
+							{
+								"content": "<p>helpCenter.text488</p>"
+							},
+							{
+								"content": "<p>helpCenter.text489</p>"
+							},
+							{
+								"content": "<p>helpCenter.text494</p>"
+							},
+							{
+								"content": "<p>helpCenter.text500</p>"
+							},
+							{
+								"content": "<p>helpCenter.text501</p>"
+							},
+							{
+								"content": "<p>helpCenter.text502</p>"
+							},
+							{
+								"content": "<p>helpCenter.text507</p>"
+							},
+							{
+								"content": "<p>helpCenter.text508</p>"
+							},
+							{
+								"content": "<p>helpCenter.text509</p>"
+							},
+							{
+								"content": "<p>helpCenter.text510</p>"
+							},
+							{
+								"content": "<p>helpCenter.text511</p>"
+							},
+							{
+								"content": "<p>helpCenter.text517</p>"
+							},
+							{
+								"content": "<p>helpCenter.text518</p>"
+							},
+							{
+								"content": "<p>helpCenter.text525</p>"
+							},
+							{
+								"content": "<p>helpCenter.text531</p>"
+							},
+							{
+								"content": "<p>helpCenter.text532</p>"
+							},
+							{
+								"content": "<p>helpCenter.text533</p>"
+							},
+							{
+								"content": "<p>helpCenter.text538</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text449</li><li>helpCenter.text450</li><li>helpCenter.text451</li><li>helpCenter.text452</li><li>helpCenter.text453</li><li>helpCenter.text503</li><li>helpCenter.text504</li><li>helpCenter.text505</li><li>helpCenter.text506</li><li>helpCenter.text512</li><li>helpCenter.text513</li><li>helpCenter.text514</li><li>helpCenter.text515</li><li>helpCenter.text516</li><li>helpCenter.text519</li><li>helpCenter.text520</li><li>helpCenter.text521</li><li>helpCenter.text522</li><li>helpCenter.text523</li><li>helpCenter.text524</li><li>helpCenter.text526</li><li>helpCenter.text527</li><li>helpCenter.text528</li><li>helpCenter.text529</li><li>helpCenter.text530</li></ul>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text464</li><li>helpCenter.text465</li><li>helpCenter.text466</li><li>helpCenter.text467</li><li>helpCenter.text468</li><li>helpCenter.text471</li><li>helpCenter.text472</li><li>helpCenter.text473</li><li>helpCenter.text474</li><li>helpCenter.text475</li><li>helpCenter.text478</li><li>helpCenter.text479</li><li>helpCenter.text480</li><li>helpCenter.text481</li><li>helpCenter.text482</li><li>helpCenter.text483</li><li>helpCenter.text484</li><li>helpCenter.text485</li><li>helpCenter.text490</li><li>helpCenter.text491</li><li>helpCenter.text492</li><li>helpCenter.text493</li><li>helpCenter.text495</li><li>helpCenter.text496</li><li>helpCenter.text497</li><li>helpCenter.text498</li><li>helpCenter.text499</li><li>helpCenter.text534</li><li>helpCenter.text535</li><li>helpCenter.text536</li><li>helpCenter.text537</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 12,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text24",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text539</p>"
+							},
+							{
+								"content": "<p>helpCenter.text540</p>"
+							}
+						]
+					},
+					{
+						"qaId": 13,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text25",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text541</p>"
+							},
+							{
+								"content": "<p>helpCenter.text542</p>"
+							},
+							{
+								"content": "<p>helpCenter.text543</p>"
+							},
+							{
+								"content": "<p>helpCenter.text544</p>"
+							},
+							{
+								"content": "<p>helpCenter.text545</p>"
+							}
+						]
+					},
+					{
+						"qaId": 14,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text26",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text546</p>"
+							},
+							{
+								"content": "<p>helpCenter.text547</p>"
+							},
+							{
+								"content": "<p>helpCenter.text548</p>"
+							},
+							{
+								"content": "<p>helpCenter.text549</p>"
+							},
+							{
+								"content": "<p>helpCenter.text550</p>"
+							},
+							{
+								"content": "<p>helpCenter.text551</p>"
+							}
+						]
+					},
+					{
+						"qaId": 15,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text27",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text552</p>"
+							},
+							{
+								"content": "<p>helpCenter.text553</p>"
+							},
+							{
+								"content": "<p>helpCenter.text554</p>"
+							},
+							{
+								"content": "<p>helpCenter.text558</p>"
+							},
+							{
+								"content": "<p>helpCenter.text559</p>"
+							},
+							{
+								"content": "<p>helpCenter.text560</p>"
+							},
+							{
+								"content": "<p>helpCenter.text561</p>"
+							},
+							{
+								"content": "<p>helpCenter.text562</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text555</li><li>helpCenter.text556</li><li>helpCenter.text557</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 16,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text28",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text563</p>"
+							},
+							{
+								"content": "<p>helpCenter.text564</p>"
+							},
+							{
+								"content": "<p>helpCenter.text565</p>"
+							},
+							{
+								"content": "<p>helpCenter.text568</p>"
+							},
+							{
+								"content": "<p>helpCenter.text570</p>"
+							},
+							{
+								"content": "<p>helpCenter.text573</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text566</li><li>helpCenter.text567</li><li>helpCenter.text569</li><li>helpCenter.text571</li><li>helpCenter.text572</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 17,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text29",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text574</p>"
+							},
+							{
+								"content": "<p>helpCenter.text575</p>"
+							},
+							{
+								"content": "<p>helpCenter.text576</p>"
+							},
+							{
+								"content": "<p>helpCenter.text580</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text577</li><li>helpCenter.text578</li><li>helpCenter.text579</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 18,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text30",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text581</p>"
+							},
+							{
+								"content": "<p>helpCenter.text582</p>"
+							},
+							{
+								"content": "<p>helpCenter.text587</p>"
+							},
+							{
+								"content": "<p>helpCenter.text593</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text583</li><li>helpCenter.text584</li><li>helpCenter.text585</li><li>helpCenter.text586</li><li>helpCenter.text588</li><li>helpCenter.text589</li><li>helpCenter.text590</li><li>helpCenter.text591</li><li>helpCenter.text592</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 19,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text31",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text594</p>"
+							},
+							{
+								"content": "<p>helpCenter.text595</p>"
+							},
+							{
+								"content": "<p>helpCenter.text596</p>"
+							},
+							{
+								"content": "<p>helpCenter.text597</p>"
+							},
+							{
+								"content": "<p>helpCenter.text598</p>"
+							},
+							{
+								"content": "<p>helpCenter.text599</p>"
+							},
+							{
+								"content": "<p>helpCenter.text600</p>"
+							},
+							{
+								"content": "<p>helpCenter.text601</p>"
+							},
+							{
+								"content": "<p>helpCenter.text602</p>"
+							}
+						]
+					},
+					{
+						"qaId": 20,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text32",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text603</p>"
+							},
+							{
+								"content": "<p>helpCenter.text604</p>"
+							},
+							{
+								"content": "<p>helpCenter.text609</p>"
+							},
+							{
+								"content": "<p>helpCenter.text610</p>"
+							},
+							{
+								"content": "<p>helpCenter.text612</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text605</li><li>helpCenter.text606</li><li>helpCenter.text607</li><li>helpCenter.text608</li><li>helpCenter.text611</li></ul>"
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"issueId": 2,
+		"issue": "helpCenter.text2",
+		"types": [
+			{
+				"typeId": 2,
+				"type": "helpCenter.text8",
+				"questions": [
+					{
+						"qaId": 21,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text33",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text613</p>"
+							},
+							{
+								"content": "<p>helpCenter.text615</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text614</li><li>helpCenter.text616</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 22,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text34",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text617</p>"
+							},
+							{
+								"content": "<p>helpCenter.text624</p>"
+							},
+							{
+								"content": "<p>helpCenter.text625</p>"
+							},
+							{
+								"content": "<p>helpCenter.text626</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text618</li><li>helpCenter.text619</li><li>helpCenter.text620</li><li>helpCenter.text621</li><li>helpCenter.text622</li><li>helpCenter.text623</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 23,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text35",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text627</p>"
+							},
+							{
+								"content": "<p>helpCenter.text628</p>"
+							}
+						]
+					},
+					{
+						"qaId": 24,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text36",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text629</p>"
+							},
+							{
+								"content": "<p>helpCenter.text630</p>"
+							},
+							{
+								"content": "<p>helpCenter.text631</p>"
+							},
+							{
+								"content": "<p>helpCenter.text632</p>"
+							},
+							{
+								"content": "<p>helpCenter.text633</p>"
+							}
+						]
+					},
+					{
+						"qaId": 25,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text37",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text634</p>"
+							},
+							{
+								"content": "<p>helpCenter.text635</p>"
+							},
+							{
+								"content": "<p>helpCenter.text640</p>"
+							},
+							{
+								"content": "<p>helpCenter.text641</p>"
+							},
+							{
+								"content": "<p>helpCenter.text642</p>"
+							},
+							{
+								"content": "<p>helpCenter.text649</p>"
+							},
+							{
+								"content": "<p>helpCenter.text650</p>"
+							},
+							{
+								"content": "<p>helpCenter.text651</p>"
+							},
+							{
+								"content": "<p>helpCenter.text655</p>"
+							},
+							{
+								"content": "<p>helpCenter.text656</p>"
+							},
+							{
+								"content": "<p>helpCenter.text661</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text636</li><li>helpCenter.text637</li><li>helpCenter.text638</li><li>helpCenter.text639</li><li>helpCenter.text643</li><li>helpCenter.text644</li><li>helpCenter.text645</li><li>helpCenter.text646</li><li>helpCenter.text647</li><li>helpCenter.text648</li><li>helpCenter.text657</li><li>helpCenter.text658</li><li>helpCenter.text659</li><li>helpCenter.text660</li></ul>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text652</li><li>helpCenter.text653</li><li>helpCenter.text654</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 26,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text38",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text662</p>"
+							},
+							{
+								"content": "<p>helpCenter.text663</p>"
+							},
+							{
+								"content": "<p>helpCenter.text664</p>"
+							},
+							{
+								"content": "<p>helpCenter.text665</p>"
+							},
+							{
+								"content": "<p>helpCenter.text668</p>"
+							},
+							{
+								"content": "<p>helpCenter.text673</p>"
+							},
+							{
+								"content": "<p>helpCenter.text679</p>"
+							},
+							{
+								"content": "<p>helpCenter.text680</p>"
+							},
+							{
+								"content": "<p>helpCenter.text681</p>"
+							},
+							{
+								"content": "<p>helpCenter.text682</p>"
+							},
+							{
+								"content": "<p>helpCenter.text683</p>"
+							},
+							{
+								"content": "<p>helpCenter.text684</p>"
+							},
+							{
+								"content": "<p>helpCenter.text685</p>"
+							},
+							{
+								"content": "<p>helpCenter.text689</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text666</li><li>helpCenter.text667</li><li>helpCenter.text669</li><li>helpCenter.text670</li><li>helpCenter.text671</li><li>helpCenter.text672</li><li>helpCenter.text674</li><li>helpCenter.text675</li><li>helpCenter.text676</li><li>helpCenter.text677</li><li>helpCenter.text678</li><li>helpCenter.text686</li><li>helpCenter.text687</li><li>helpCenter.text688</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 27,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text39",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text690</p>"
+							},
+							{
+								"content": "<p>helpCenter.text691</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text692</li><li>helpCenter.text693</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 28,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text40",
+						"contents": [
+							{
+								"content": "<P>helpCenter.text694</P>"
+							},
+							{
+								"content": "<p>helpCenter.text696</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text695</li><li>helpCenter.text697</li><li>helpCenter.text698</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 29,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text41",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text699</p>"
+							},
+							{
+								"content": "<p>helpCenter.text700</p>"
+							},
+							{
+								"content": "<p>helpCenter.text701</p>"
+							}
+						]
+					},
+					{
+						"qaId": 30,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text42",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text702</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text703</li><li>helpCenter.text704</li><li>helpCenter.text705</li><li>helpCenter.text706</li><li>helpCenter.text707</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 31,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text43",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text708</p>"
+							},
+							{
+								"content": "<p>helpCenter.text709</p>"
+							},
+							{
+								"content": "<p>helpCenter.text710</p>"
+							},
+							{
+								"content": "<p>helpCenter.text711</p>"
+							},
+							{
+								"content": "<p>helpCenter.text712</p>"
+							}
+						]
+					},
+					{
+						"qaId": 32,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text44",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text713</p>"
+							},
+							{
+								"content": "<p>helpCenter.text714</p>"
+							}
+						]
+					},
+					{
+						"qaId": 33,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text45",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text715</p>"
+							},
+							{
+								"content": "<p>helpCenter.text716</p>"
+							},
+							{
+								"content": "<p>helpCenter.text717</p>"
+							},
+							{
+								"content": "<p>helpCenter.text718</p>"
+							},
+							{
+								"content": "<p>helpCenter.text719</p>"
+							},
+							{
+								"content": "<p>helpCenter.text720</p>"
+							},
+							{
+								"content": "<p>helpCenter.text721</p>"
+							},
+							{
+								"content": "<p>helpCenter.text722</p>"
+							},
+							{
+								"content": "<p>helpCenter.text723</p>"
+							},
+							{
+								"content": "<p>helpCenter.text724</p>"
+							},
+							{
+								"content": "<p>helpCenter.text725</p>"
+							},
+							{
+								"content": "<p>helpCenter.text726</p>"
+							},
+							{
+								"content": "<p>helpCenter.text727</p>"
+							}
+						]
+					},
+					{
+						"qaId": 34,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text46",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text728</p>"
+							},
+							{
+								"content": "<p>helpCenter.text729</p>"
+							},
+							{
+								"content": "<p>helpCenter.text730</p>"
+							},
+							{
+								"content": "<p>helpCenter.text731</p>"
+							},
+							{
+								"content": "<p>helpCenter.text732</p>"
+							},
+							{
+								"content": "<p>helpCenter.text733</p>"
+							},
+							{
+								"content": "<p>helpCenter.text734</p>"
+							},
+							{
+								"content": "<p>helpCenter.text735</p>"
+							},
+							{
+								"content": "<p>helpCenter.text736</p>"
+							},
+							{
+								"content": "<p>helpCenter.text737</p>"
+							},
+							{
+								"content": "<p>helpCenter.text738</p>"
+							},
+							{
+								"content": "<p>helpCenter.text739</p>"
+							},
+							{
+								"content": "<p>helpCenter.text740</p>"
+							},
+							{
+								"content": "<p>helpCenter.text741</p>"
+							},
+							{
+								"content": "<p>helpCenter.text747</p>"
+							},
+							{
+								"content": "<p>helpCenter.text748</p>"
+							},
+							{
+								"content": "<p>helpCenter.text749</p>"
+							},
+							{
+								"content": "<p>helpCenter.text760</p>"
+							},
+							{
+								"content": "<p>helpCenter.text761</p>"
+							},
+							{
+								"content": "<p>helpCenter.text762</p>"
+							},
+							{
+								"content": "<p>helpCenter.text763</p>"
+							},
+							{
+								"content": "<p>helpCenter.text764</p>"
+							},
+							{
+								"content": "<p>helpCenter.text765</p>"
+							},
+							{
+								"content": "<p>helpCenter.text766</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text742</li><li>helpCenter.text743</li><li>helpCenter.text744</li><li>helpCenter.text745</li><li>helpCenter.text746</li><li>helpCenter.text750</li><li>helpCenter.text751</li><li>helpCenter.text752</li><li>helpCenter.text753</li><li>helpCenter.text754</li><li>helpCenter.text755</li><li>helpCenter.text756</li><li>helpCenter.text757</li><li>helpCenter.text758</li><li>helpCenter.text759</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 35,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text47",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text767</p>"
+							},
+							{
+								"content": "<p>helpCenter.text768</p>"
+							},
+							{
+								"content": "<p>helpCenter.text769</p>"
+							},
+							{
+								"content": "<p>helpCenter.text770</p>"
+							},
+							{
+								"content": "<p>helpCenter.text771</p>"
+							}
+						]
+					},
+					{
+						"qaId": 36,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text48",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text772</p>"
+							},
+							{
+								"content": "<p>helpCenter.text773</p>"
+							}
+						]
+					},
+					{
+						"qaId": 37,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text49",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text774</p>"
+							}
+						]
+					},
+					{
+						"qaId": 38,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text50",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text775</p>"
+							},
+							{
+								"content": "<p>helpCenter.text776</p>"
+							},
+							{
+								"content": "<p>helpCenter.text779</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text777</li><li>helpCenter.text778</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 39,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text51",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text780</p>"
+							},
+							{
+								"content": "<p>helpCenter.text781</p>"
+							},
+							{
+								"content": "<p>helpCenter.text782</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text783</li><li>helpCenter.text784</li><li>helpCenter.text785</li><li>helpCenter.text786</li><li>helpCenter.text787</li><li>helpCenter.text788</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 40,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text52",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text789</p>"
+							},
+							{
+								"content": "<p>helpCenter.text790</p>"
+							},
+							{
+								"content": "<p>helpCenter.text791</p>"
+							},
+							{
+								"content": "<p>helpCenter.text792</p>"
+							},
+							{
+								"content": "<p>helpCenter.text793</p>"
+							},
+							{
+								"content": "<p>helpCenter.text794</p>"
+							},
+							{
+								"content": "<p>helpCenter.text795</p>"
+							},
+							{
+								"content": "<p>helpCenter.text796</p>"
+							},
+							{
+								"content": "<p>helpCenter.text797</p>"
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"issueId": 3,
+		"issue": "helpCenter.text3",
+		"types": [
+			{
+				"typeId": 3,
+				"type": "helpCenter.text9",
+				"questions": [
+					{
+						"qaId": 41,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text53",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text798</p>"
+							},
+							{
+								"content": "<p>helpCenter.text799</p>"
+							},
+							{
+								"content": "<p>helpCenter.text800</p>"
+							},
+							{
+								"content": "<p>helpCenter.text801</p>"
+							},
+							{
+								"content": "<p>helpCenter.text802</p>"
+							},
+							{
+								"content": "<p>helpCenter.text803</p>"
+							}
+						]
+					},
+					{
+						"qaId": 42,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text54",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text804</p>"
+							},
+							{
+								"content": "<p>helpCenter.text805</p>"
+							},
+							{
+								"content": "<p>helpCenter.text806</p>"
+							},
+							{
+								"content": "<p>helpCenter.text807</p>"
+							},
+							{
+								"content": "<p>helpCenter.text808</p>"
+							}
+						]
+					},
+					{
+						"qaId": 43,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text55",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text809</p>"
+							},
+							{
+								"content": "<p>helpCenter.text810</p>"
+							},
+							{
+								"content": "<p>helpCenter.text816</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text817</li><li>helpCenter.text818</li></ul>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text811</li><li>helpCenter.text812</li><li>helpCenter.text813</li><li>helpCenter.text814</li><li>helpCenter.text815</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 44,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text56",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text819</p>"
+							},
+							{
+								"content": "<p>helpCenter.text820</p>"
+							},
+							{
+								"content": "<p>helpCenter.text825</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text821</li><li>helpCenter.text822</li><li>helpCenter.text823</li><li>helpCenter.text824</li><li>helpCenter.text826</li><li>helpCenter.text827</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 45,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text57",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text828</p>"
+							},
+							{
+								"content": "<p>helpCenter.text829</p>"
+							},
+							{
+								"content": "<p>helpCenter.text830</p>"
+							}
+						]
+					},
+					{
+						"qaId": 46,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text58",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text831</p>"
+							},
+							{
+								"content": "<p>helpCenter.text832</p>"
+							},
+							{
+								"content": "<p>helpCenter.text833</p>"
+							}
+						]
+					},
+					{
+						"qaId": 47,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text59",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text834</p>"
+							},
+							{
+								"content": "<p>helpCenter.text835</p>"
+							},
+							{
+								"content": "<p>helpCenter.text840</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text836</li><li>helpCenter.text837</li><li>helpCenter.text838</li><li>helpCenter.text839</li><li>helpCenter.text841</li><li>helpCenter.text842</li><li>helpCenter.text843</li><li>helpCenter.text844</li><li>helpCenter.text845</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 48,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text60",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text846</p>"
+							},
+							{
+								"content": "<p>helpCenter.text847</p>"
+							},
+							{
+								"content": "<p>helpCenter.text848</p>"
+							},
+							{
+								"content": "<p>helpCenter.text849</p>"
+							},
+							{
+								"content": "<p>helpCenter.text850</p>"
+							}
+						]
+					},
+					{
+						"qaId": 49,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text61",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text851</p>"
+							},
+							{
+								"content": "<p>helpCenter.text853</p>"
+							},
+							{
+								"content": "<p>helpCenter.text855</p>"
+							},
+							{
+								"content": "<p>helpCenter.text860</p>"
+							},
+							{
+								"content": "<p>helpCenter.text862</p>"
+							},
+							{
+								"content": "<p>helpCenter.text863</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text852</li><li>helpCenter.text854</li><li>helpCenter.text856</li><li>helpCenter.text857</li><li>helpCenter.text858</li><li>helpCenter.text859</li><li>helpCenter.text861</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 50,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text62",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text864</p>"
+							},
+							{
+								"content": "<p>helpCenter.text865</p>"
+							},
+							{
+								"content": "<p>helpCenter.text866</p>"
+							}
+						]
+					},
+					{
+						"qaId": 51,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text63",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text867</p>"
+							},
+							{
+								"content": "<p>helpCenter.text874</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text875</li><li>helpCenter.text876</li><li>helpCenter.text877</li><li>helpCenter.text878</li></ul>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text868</li><li>helpCenter.text869</li><li>helpCenter.text870</li><li>helpCenter.text871</li><li>helpCenter.text872</li><li>helpCenter.text873</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 52,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text64",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text879</p>"
+							},
+							{
+								"content": "<p>helpCenter.text881</p>"
+							},
+							{
+								"content": "<p>helpCenter.text882</p>"
+							},
+							{
+								"content": "<p>helpCenter.text883</p>"
+							},
+							{
+								"content": "<p>helpCenter.text885</p>"
+							},
+							{
+								"content": "<p>helpCenter.text886</p>"
+							},
+							{
+								"content": "<p>helpCenter.text887</p>"
+							},
+							{
+								"content": "<p>helpCenter.text889</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text880</li><li>helpCenter.text884</li><li>helpCenter.text888</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 53,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text65",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text890</p>"
+							},
+							{
+								"content": "<p>helpCenter.text891</p>"
+							},
+							{
+								"content": "<p>helpCenter.text892</p>"
+							},
+							{
+								"content": "<p>helpCenter.text893</p>"
+							}
+						]
+					},
+					{
+						"qaId": 54,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text66",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text894</p>"
+							},
+							{
+								"content": "<p>helpCenter.text895</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text896</li><li>helpCenter.text897</li><li>helpCenter.text898</li><li>helpCenter.text899</li><li>helpCenter.text900</li><li>helpCenter.text901</li><li>helpCenter.text902</li><li>helpCenter.text903</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 55,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text67",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text904</p>"
+							},
+							{
+								"content": "<p>helpCenter.text905</p>"
+							},
+							{
+								"content": "<p>helpCenter.text906</p>"
+							},
+							{
+								"content": "<p>helpCenter.text911</p>"
+							},
+							{
+								"content": "<p>helpCenter.text912</p>"
+							},
+							{
+								"content": "<p>helpCenter.text913</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text907</li><li>helpCenter.text908</li><li>helpCenter.text909</li><li>helpCenter.text910</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 56,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text68",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text914</p>"
+							},
+							{
+								"content": "<p>helpCenter.text916</p>"
+							},
+							{
+								"content": "<p>helpCenter.text918</p>"
+							},
+							{
+								"content": "<p>helpCenter.text920</p>"
+							},
+							{
+								"content": "<p>helpCenter.text922</p>"
+							},
+							{
+								"content": "<p>helpCenter.text923</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text915</li><li>helpCenter.text917</li><li>helpCenter.text919</li><li>helpCenter.text921</li><li>helpCenter.text924</li><li>helpCenter.text925</li><li>helpCenter.text926</li><li>helpCenter.text927</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 57,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text69",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text928</p>"
+							},
+							{
+								"content": "<p>helpCenter.text929</p>"
+							},
+							{
+								"content": "<p>helpCenter.text930</p>"
+							},
+							{
+								"content": "<p>helpCenter.text935</p>"
+							},
+							{
+								"content": "<p>helpCenter.text936</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text931</li><li>helpCenter.text932</li><li>helpCenter.text933</li><li>helpCenter.text934</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 58,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text70",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text937</p>"
+							},
+							{
+								"content": "<p>helpCenter.text942</p>"
+							},
+							{
+								"content": "<p>helpCenter.text943</p>"
+							},
+							{
+								"content": "<p>helpCenter.text944</p>"
+							},
+							{
+								"content": "<p>helpCenter.text950</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text938</li><li>helpCenter.text939</li><li>helpCenter.text940</li><li>helpCenter.text941</li></ul>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text945</li><li>helpCenter.text946</li><li>helpCenter.text947</li><li>helpCenter.text948</li><li>helpCenter.text949</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 59,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text71",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text951</p>"
+							},
+							{
+								"content": "<p>helpCenter.text955</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text952</li><li>helpCenter.text953</li><li>helpCenter.text954</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 60,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text72",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text956</p>"
+							},
+							{
+								"content": "<p>helpCenter.text958</p>"
+							},
+							{
+								"content": "<p>helpCenter.text959</p>"
+							},
+							{
+								"content": "<p>helpCenter.text960</p>"
+							},
+							{
+								"content": "<p>helpCenter.text962</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text957</li><li>helpCenter.text961</li></ul>"
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"issueId": 4,
+		"issue": "helpCenter.text4",
+		"types": [
+			{
+				"typeId": 4,
+				"type": "helpCenter.text10",
+				"questions": [
+					{
+						"qaId": 61,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text73",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text963</p>"
+							},
+							{
+								"content": "<p>helpCenter.text964</p>"
+							},
+							{
+								"content": "<p>helpCenter.text965</p>"
+							}
+						]
+					},
+					{
+						"qaId": 62,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text74",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text966</p>"
+							},
+							{
+								"content": "<p>helpCenter.text967</p>"
+							},
+							{
+								"content": "<p>helpCenter.text968</p>"
+							},
+							{
+								"content": "<p>helpCenter.text969</p>"
+							},
+							{
+								"content": "<p>helpCenter.text970</p>"
+							},
+							{
+								"content": "<p>helpCenter.text971</p>"
+							},
+							{
+								"content": "<p>helpCenter.text972</p>"
+							},
+							{
+								"content": "<p>helpCenter.text973</p>"
+							},
+							{
+								"content": "<p>helpCenter.text974</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text975</li><li>helpCenter.text976</li><li>helpCenter.text977</li><li>helpCenter.text978</li><li>helpCenter.text979</li><li>helpCenter.text980</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 63,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text75",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text981</p>"
+							},
+							{
+								"content": "<p>helpCenter.text982</p>"
+							},
+							{
+								"content": "<p>helpCenter.text983</p>"
+							},
+							{
+								"content": "<p>helpCenter.text997</p>"
+							},
+							{
+								"content": "<p>helpCenter.text998</p>"
+							},
+							{
+								"content": "<p>helpCenter.text999</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text984</li><li>helpCenter.text985</li><li>helpCenter.text986</li><li>helpCenter.text987</li><li>helpCenter.text988</li><li>helpCenter.text989</li><li>helpCenter.text990</li><li>helpCenter.text991</li><li>helpCenter.text992</li><li>helpCenter.text993</li><li>helpCenter.text994</li><li>helpCenter.text995</li><li>helpCenter.text996</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 64,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text76",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1000</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1003</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text1001</li><li>helpCenter.text1002</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 65,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text77",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1004</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1005</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1006</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1007</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1008</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1009</li><li>helpCenter.text1010</li><li>helpCenter.text1011</li><li>helpCenter.text1012</li><li>helpCenter.text1013</li><li>helpCenter.text1014</li><li>helpCenter.text1015</li><li>helpCenter.text1016</li><li>helpCenter.text1017</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 66,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text78",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1018</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1020</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1022</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1024</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1026</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1027</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1019</li><li>helpCenter.text1021</li><li>helpCenter.text1023</li><li>helpCenter.text1025</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 67,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text79",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1028</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1029</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1033</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1038</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1030</li><li>helpCenter.text1031</li><li>helpCenter.text1032</li><li>helpCenter.text1034</li><li>helpCenter.text1035</li><li>helpCenter.text1036</li><li>helpCenter.text1037</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 68,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text80",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1039</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1043</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text1040</li><li>helpCenter.text1041</li><li>helpCenter.text1042</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 69,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text81",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1044</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1045</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1054</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1055</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1056</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1061</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1066</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1067</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1068</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1046</li><li>helpCenter.text1047</li><li>helpCenter.text1048</li><li>helpCenter.text1049</li><li>helpCenter.text1050</li><li>helpCenter.text1051</li><li>helpCenter.text1052</li><li>helpCenter.text1053</li><li>helpCenter.text1062</li><li>helpCenter.text1063</li><li>helpCenter.text1064</li><li>helpCenter.text1065</li></ul>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text1057</li><li>helpCenter.text1058</li><li>helpCenter.text1059</li><li>helpCenter.text1060</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 70,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text82",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1069</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1070</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1071</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1072</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1073</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1074</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1075</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1076</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1077</p>"
+							}
+						]
+					},
+					{
+						"qaId": 71,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text83",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1078</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1084</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1079</li><li>helpCenter.text1080</li><li>helpCenter.text1081</li><li>helpCenter.text1082</li><li>helpCenter.text1083</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 72,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text84",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1085</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1086</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1087</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1088</p>"
+							}
+						]
+					},
+					{
+						"qaId": 73,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text85",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1089</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1090</p>"
+							}
+						]
+					},
+					{
+						"qaId": 74,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text86",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1091</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text1092</li><li>helpCenter.text1093</li><li>helpCenter.text1094</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 75,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text87",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1095</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1096</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1097</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1101</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1102</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1098</li><li>helpCenter.text1099</li><li>helpCenter.text1100</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 76,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text88",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1103</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text1104</li><li>helpCenter.text1105</li><li>helpCenter.text1106</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 77,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text89",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1107</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1112</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1113</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text1108</li><li>helpCenter.text1109</li><li>helpCenter.text1110</li><li>helpCenter.text1111</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 78,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text90",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1114</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1115</p>"
+							}
+						]
+					},
+					{
+						"qaId": 79,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text91",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1116</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1117</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1118</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1119</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1120</p>"
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"issueId": 5,
+		"issue": "helpCenter.text5",
+		"types": [
+			{
+				"typeId": 5,
+				"type": "helpCenter.text11",
+				"questions": [
+					{
+						"qaId": 80,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text92",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1121</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1122</p>"
+							}
+						]
+					},
+					{
+						"qaId": 81,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text93",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1123</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1124</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1125</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1131</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1136</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1137</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text1126</li><li>helpCenter.text1127</li><li>helpCenter.text1128</li><li>helpCenter.text1129</li><li>helpCenter.text1130</li><li>helpCenter.text1132</li><li>helpCenter.text1133</li><li>helpCenter.text1134</li><li>helpCenter.text1135</li><li>helpCenter.text1138</li><li>helpCenter.text1139</li><li>helpCenter.text1140</li><li>helpCenter.text1141</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 82,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text94",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1142</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1143</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1149</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1150</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1151</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1152</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1153</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1144</li><li>helpCenter.text1145</li><li>helpCenter.text1146</li><li>helpCenter.text1147</li><li>helpCenter.text1148</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 83,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text95",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1154</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1160</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1166</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text1155</li><li>helpCenter.text1156</li><li>helpCenter.text1157</li><li>helpCenter.text1158</li><li>helpCenter.text1159</li><li>helpCenter.text1161</li><li>helpCenter.text1162</li><li>helpCenter.text1163</li><li>helpCenter.text1164</li><li>helpCenter.text1165</li><li>helpCenter.text1167</li><li>helpCenter.text1168</li><li>helpCenter.text1169</li><li>helpCenter.text1170</li><li>helpCenter.text1171</li><li>helpCenter.text1172</li><li>helpCenter.text1173</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 84,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text96",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1174</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1175</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1176</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1177</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1185</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1186</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1178</li><li>helpCenter.text1179</li><li>helpCenter.text1180</li><li>helpCenter.text1181</li><li>helpCenter.text1182</li><li>helpCenter.text1183</li><li>helpCenter.text1184</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 85,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text97",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1187</p>"
+							}
+						]
+					},
+					{
+						"qaId": 86,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text98",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1188</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1189</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1190</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1194</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1191</li><li>helpCenter.text1192</li><li>helpCenter.text1193</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 87,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text99",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1195</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1196</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1197</p>"
+							}
+						]
+					},
+					{
+						"qaId": 88,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text100",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1198</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1199</p>"
+							}
+						]
+					},
+					{
+						"qaId": 89,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text101",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1200</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1201</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1202</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1203</li><li>helpCenter.text1204</li><li>helpCenter.text1205</li><li>helpCenter.text1206</li><li>helpCenter.text1207</li><li>helpCenter.text1208</li><li>helpCenter.text1209</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 90,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text102",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1210</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1211</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1212</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1213</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1214</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1215</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1216</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1217</p>"
+							}
+						]
+					},
+					{
+						"qaId": 91,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text103",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1218</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1219</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1224</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1225</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1226</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1227</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1228</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1229</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1230</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1231</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1220</li><li>helpCenter.text1221</li><li>helpCenter.text1222</li><li>helpCenter.text1223</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 92,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text104",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1232</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1233</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1234</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1240</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1235</li><li>helpCenter.text1236</li><li>helpCenter.text1237</li><li>helpCenter.text1238</li><li>helpCenter.text1239</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 93,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text105",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1241</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1242</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1243</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1246</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1247</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1248</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1249</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1250</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1254</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1255</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1256</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1257</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1258</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1259</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1244</li><li>helpCenter.text1245</li><li>helpCenter.text1251</li><li>helpCenter.text1252</li><li>helpCenter.text1253</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 94,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text106",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1260</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1261</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1268</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text1262</li><li>helpCenter.text1263</li><li>helpCenter.text1264</li><li>helpCenter.text1265</li><li>helpCenter.text1266</li><li>helpCenter.text1267</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 95,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text107",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1269</p>"
+							}
+						]
+					},
+					{
+						"qaId": 96,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text108",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1270</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1271</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1272</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1273</li><li>helpCenter.text1274</li><li>helpCenter.text1275</li><li>helpCenter.text1276</li><li>helpCenter.text1277</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 97,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text109",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1278</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1279</p>"
+							}
+						]
+					},
+					{
+						"qaId": 98,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text110",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1280</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1281</p>"
+							}
+						]
+					},
+					{
+						"qaId": 99,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text111",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1282</p>"
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"issueId": 6,
+		"issue": "helpCenter.text6",
+		"types": [
+			{
+				"typeId": 6,
+				"type": "helpCenter.text12",
+				"questions": [
+					{
+						"qaId": 100,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text112",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1283</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1284</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1285</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1286</p>"
+							}
+						]
+					},
+					{
+						"qaId": 101,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text113",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1287</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1288</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1289</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1290</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1291</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1295</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1292</li><li>helpCenter.text1293</li><li>helpCenter.text1294</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 102,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text114",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1296</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1297</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1298</p>"
+							}
+						]
+					},
+					{
+						"qaId": 103,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text115",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1299</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1300</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1301</p>"
+							}
+						]
+					},
+					{
+						"qaId": 104,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text116",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1302</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1303</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1306</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1307</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1308</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1304</li><li>helpCenter.text1305</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 105,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text117",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1309</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1315</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1310</li><li>helpCenter.text1311</li><li>helpCenter.text1312</li><li>helpCenter.text1313</li><li>helpCenter.text1314</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 106,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text118",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1316</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1317</p>"
+							}
+						]
+					},
+					{
+						"qaId": 107,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text119",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1318</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1319</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1321</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1323</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1325</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1327</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1329</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1330</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1320</li><li>helpCenter.text1322</li><li>helpCenter.text1324</li><li>helpCenter.text1326</li><li>helpCenter.text1328</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 108,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text120",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1331</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1333</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1335</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1337</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1339</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1332</li><li>helpCenter.text1334</li><li>helpCenter.text1336</li><li>helpCenter.text1338</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 109,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text121",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1340</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1341</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text1342</li><li>helpCenter.text1343</li><li>helpCenter.text1344</li><li>helpCenter.text1345</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 110,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text122",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1346</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1347</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1348</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1349</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1350</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1354</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1355</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1356</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1351</li><li>helpCenter.text1352</li><li>helpCenter.text1353</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 111,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text123",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1357</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1358</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1359</p>"
+							}
+						]
+					},
+					{
+						"qaId": 112,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text124",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1360</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1361</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1362</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1365</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1366</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1363</li><li>helpCenter.text1364</li></ul>"
+							}
+						]
+					},
+					{
+						"qaId": 113,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text125",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1367</p>"
+							},
+							{
+								"content": "<ol><li>helpCenter.text1368</li><li>helpCenter.text1369</li><li>helpCenter.text1370</li></ol>"
+							}
+						]
+					},
+					{
+						"qaId": 114,
+						"ctime": "2024-09-16",
+						"utime": "2024-09-16",
+						"question": "helpCenter.text126",
+						"contents": [
+							{
+								"content": "<p>helpCenter.text1371</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1372</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1373</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1377</p>"
+							},
+							{
+								"content": "<p>helpCenter.text1382</p>"
+							},
+							{
+								"content": "<ul><li>helpCenter.text1374</li><li>helpCenter.text1375</li><li>helpCenter.text1376</li><li>helpCenter.text1378</li><li>helpCenter.text1379</li><li>helpCenter.text1380</li><li>helpCenter.text1381</li></ul>"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+]

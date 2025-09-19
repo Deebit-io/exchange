@@ -1,0 +1,562 @@
+{
+	"v": "5.7.7",
+	"fr": 30,
+	"ip": 0,
+	"op": 86,
+	"w": 400,
+	"h": 400,
+	"nm": "合成 1",
+	"ddd": 0,
+	"assets": [
+		{
+			"id": "image_0",
+			"w": 47,
+			"h": 132,
+			"u": "",
+			"p": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC8AAACECAMAAAA3IoKzAAAAJHpUWHRDcmVhdG9yAAAImXNMyU9KVXBMK0ktUnBNS0tNLikGAEF6Bs5qehXFAAAACXBIWXMAAAABAAAAAQBPJcTWAAAAS1BMVEVHcEz////////////////////////////////////////////////////////////////////+/v7/////////////////////////Lf7wAAAAGXRSTlMAcked16xk5TkOuivJj4BVgcjmqx1WHHNxC9ZAdgAAAjhJREFUWMO1mdl2wyAMRA1mNbGzJ/3/L22WOsGA0Oih83xPjyYwslCHoVCwxtv9gOruX7qDePJ/Chg/r/yI8buVNxHBL/4jh/D6y1tR+aDjKeMXHo8ZjjjWOQ84Pmx43rHd8LzjLc46DgXPOVYF77WofNaxKXkfJeU/pHq8q3nT48ea7x7BrsFbILqg42uTV1BWEMe7Jk86vrRxsrFogqcu3YHgqZhNFG/5qK860Y6DJ7WIyicc26IIzrHvyIrKbzp2XX7ho844Nl2+aiypj1eOHcOXMRs5XkFZoWLGlV8ewZXnLR912vEE8IqP+kZHPuqU4wPEj6Lys0sXPSYHZaU+AgXyq2OL8gsf9YbjAPNvxw7nLZSVTImPennpkgD3E5SVTQpmEZ/w03ppz7eG4gRkvPrnv6/BcH2vtOz3FF03789g88kTY0V2ZQU9AxaN5HqC3fmteZAFeC/phw/dZA3rKGygIzYNlOXDjhM6PlTfYCUqH3Ts4Pmn/sRrKCtZQQbJSqYfcrxtjzRBVD7iOMpGsqkc0A30cRzQKULLRuI1K6jjaZDN0HPjSWKQrIBTa5K9YY6SJyH5ylNQVpCYJXCjwLxqA5QV/l3i4JUIsyaIfNQBx2d0JcUvgpqXLsA7LH5NE6CsdB3391iOjzrj+CbZ2lFZoRyfWlHvOmaXxQ7KSu74hO68Go0F2BQH2Rp0GzNkj6tE5W9idob23BZbITYcg4t3A16eMsfwfw7cs1kbN8CK+qrr4P4Cb/5oy2ZUe64AAAAASUVORK5CYII=",
+			"e": 1
+		},
+		{
+			"id": "image_1",
+			"w": 108,
+			"h": 84,
+			"u": "",
+			"p": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGwAAABUCAMAAABQkSI/AAAAJHpUWHRDcmVhdG9yAAAImXNMyU9KVXBMK0ktUnBNS0tNLikGAEF6Bs5qehXFAAAACXBIWXMAAAABAAAAAQBPJcTWAAAAS1BMVEVHcEz///////////////////////////////////////////////7////////////+/////////v/////////////6+vr///////8JJpXkAAAAGXRSTlMAGVmymWYNzL8zsxrMcyZ/zE3MgMtMNIym0VEcMAAAAcpJREFUaN7tme16gjAMhSu0NOUbhrr7v9LpnqkwQNI0qbp5fvCT8yR5E9qg1Ft0ZYkG0LsYTk6D/VYibXWofpxOAtHYanNzOquSLJT9JS3k1M2cpMxcA3ZJe36natnJ2pQZkJ3Jr+9uz49hZOaEkRjLSCMxTmKEQnF39LYT16zKjLYINeJIMFKfHTRYpJxwoQYu6p1BxxRIPRIJBurRSJzUh1HvjovpKwWod57pC6C+IFnRqHcwr0iP8KJQv6eFRaJ+5NVKU18Q46JQX+R+FuWlyyjUf1ALRkhih2ldJuoLIAZGoT6PSL1ZeVcrQH39xNQHzXoK9X0Y9TYS9eW/on6rAd7Uo6gfpuddvllvHzTrS0Hqy2ei/qVnfet7fHuRE86jqMe1wB+Y9e8TDo763vtyFJN60kUMf66fNADU8ahP63jU60xJUL+0IkhJG3QS9TqhhHV31q90ARjqIrHzXD9ARV9Z+t1mQbtM0ZVHKNQK9eX6t+vThDkp5bDpq8L/qOCoh4bl3w3mhKO7jMNKJeJI4KnPDeNvtlwaCdyshyOr04z64dZdfIXaSqKA08pHjD7OfWcHMxJ3ls2B43xLWrpQk6JdWlobYSf1Ba5kaTYoRIVyAAAAAElFTkSuQmCC",
+			"e": 1
+		},
+		{
+			"id": "image_2",
+			"w": 122,
+			"h": 62,
+			"u": "",
+			"p": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHoAAAA+CAMAAADTTv+sAAAAJHpUWHRDcmVhdG9yAAAImXNMyU9KVXBMK0ktUnBNS0tNLikGAEF6Bs5qehXFAAAACXBIWXMAAAABAAAAAQBPJcTWAAAAXVBMVEVHcEz//////v/////////////////////////////////////////////////////////////+//////////////////////////////////7///////////////+NtvyVAAAAH3RSTlMAIbJOp5wLshZZm1iQb2SFQi2yhnosIjd7sbKROENj4msLVQAAAYRJREFUWMPtmdlygzAMRQHL2A77Trb+/2e2naGdliQGZNlOSfWSh8xwMFwdvASB57qOvBnVpYqdkzPxVXAe1bWSzshK3NS5yVnV20dz8ah4k6tLb+819GKpwFYQltE/gsBIgxCD2FaEQWACVbzJzIOQbQAe7wSBVXh2IgzrkElvbCHQ8CSarhDh4QrJLs3HLVpk5kIwZ6fIhx5y3VWjVe/igGRLbj5ur+wQyU7N2TAgfV5E5vDSrlRPs1+SBk9uNe1MLgRSpWPXCKN7lGqBlOoAC2LzJlX/Yjs+aq6/LNW1bE3+AcmOCYRuW6raDtiF2J6MfVr4/83tqohkpjr4nKlC/dRSfSF2vWUW8UpS/VUMyc7/par9YkU7k2pJIVXjrQfE6mjaHdiX2OyzKRocK9VAFvoJy4qFEWClGsiM+5LqR3UsL/j6TVw6sX032+cdIL9qNLv5smOqTWHb6oj0KCPuBtUW4HTUszsIB6ULwtQENg+xFoLg4ARPdte7QXB3ejkLApTv7uxr00wBPrgAAAAASUVORK5CYII=",
+			"e": 1
+		},
+		{
+			"id": "image_3",
+			"w": 48,
+			"h": 133,
+			"u": "",
+			"p": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAACFCAMAAAAq24tzAAAAJHpUWHRDcmVhdG9yAAAImXNMyU9KVXBMK0ktUnBNS0tNLikGAEF6Bs5qehXFAAAACXBIWXMAAAABAAAAAQBPJcTWAAAASFBMVEVHcEz////////////////////////////////////////////////////9/f3///////////////////////////////////+433yaAAAAGHRSTlMAXxBndzhgfyAIbzBIQIA/RyhPGFBYVzd+zRytAAACPUlEQVRYw8WZyXLDIBBEhUAeCS2WvOX//zSOt4CAobtyCEcXr9QyzwOMm+ZfRjs5sccBn+/kZ3iY8PIcEzi/f80XBz5iegPSYcDhAxho/iC/A8q0BcARAS4BYJgv9TF6YNXC+UimMQJcHbhGAJDJxcAKe4Hq0e2AaqbDHjC4F1CmPgEqyk4poGeyKaAq22bmq3qMOcCAakNL4YXLdM7OV5Tt8kA501PtJQFWUO2qHr0Il2kuAgZUu5JpkPLoaiUPynRRgKyyNrMCmh6t9oBcplEFMktx1YEjqHZZ2bMIl6mrASvsRUEPES5TXwdMreTpelgA6EC1s5k2BAgzXfLloqyHh55gQbUzSzGCwAqqnSrrhMvUo/PfmToYeCl7gAHZAi8WWA/8Fe4DVTsCArUXCBDyCdUCEz2XfWchzFOBRQPoSC0LDPKHhcOAmQWYt/ZEkXmMU0NmGquVdbeEbcP9Rm1DVoGVqfZRrUQzDdz+EGwpA1YsZ25TjHZeSA+HnFnDcWM36pE8Cry9gLd2j56LY7WJw8DGnpha8kxmk7O3485w1Uw9ceH4FBgmk8GurvoVQs10Zq5ZqRd1PW7kxSxWG1mKlrzKWbjrkFe7nmljb8jFTkJBD0P0WvYlD1sKpY+QzeTIbkvBCyVThze9lrLaih6ea5MpXpSWYqwAM6h2UVlLtGix5uBe2Xr78aHHwvR1D0RrMF0KpDcdKQt0dSNlHTI/zHTDuuUO9iLRo224TB79T+HEJbp/s0/ia//5N41UaNP2evJ+AAAAAElFTkSuQmCC",
+			"e": 1
+		},
+		{
+			"id": "image_4",
+			"w": 110,
+			"h": 81,
+			"u": "",
+			"p": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAG4AAABRCAMAAAAEqWOxAAAAJHpUWHRDcmVhdG9yAAAImXNMyU9KVXBMK0ktUnBNS0tNLikGAEF6Bs5qehXFAAAACXBIWXMAAAABAAAAAQBPJcTWAAAAZlBMVEVHcEz////////////////////////////////////////////////////////////////////////8//////////////////z//////////P////////////////////////////80kJQTAAAAInRSTlMACUgEEwpCTDkmR0MFISIwKyovTBxLHUwPF0wOGDQ+NT1Bcbqq7AAAAcdJREFUaN7tmdtugzAQRAlg1jbXXKBJ0/Ty/z9ZlIcqUYDY412LVh3xzJEZzy5rJ8nflKqioaq8TYnKIQrroEfWVbU4q/lhjbKZMIvuJbc89cAa1cqwcjPBGrUVYRU0o5yd1aU0q11EFlGx4Y7yojZ8Ub48YxEZiSjf6ZXbuKrR5KQik4nytGyocWfjzAouXzdR3rvQtnLxmjIuIgvP9xjlnqj3xZ0wmCZIUL4VCCON0IYUpEHGmYUXLkfhzEzjN26AaUhhVqhvkHFVCS8O2SadF2F/s3eQwtzAa0MKs4JpSEdVD8b1kh21hRd3WH2+jzDtM+EwTrQwa3hx+eqNe4Npl/UbB9P28oU51Ljmt3TUTKCj9ispzHXUfLN01JfrIzTqRM73B/wpT6svzLnju3uWUSeyce/wp/wfdbgK85dEYebdJl1U2lJHXSyZu4yjMLsuDTqlAfNtDXZQiXRUu0WP6s39Ua4oy3/UKUzIFYSfcdocw056PUYdXavQM2zjzmK4gnMbdSwLy804qw9cV4vl5K3GLavN+a4xO7l4+Y46zKzFjhoWZb9SqQVYcwFniLIzjileLvvSirJGbVKJKD/9tWSN8qy+AXueaw7BE9XRAAAAAElFTkSuQmCC",
+			"e": 1
+		},
+		{
+			"id": "image_5",
+			"w": 120,
+			"h": 63,
+			"u": "",
+			"p": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAAA/CAMAAAAc5/w0AAAAJHpUWHRDcmVhdG9yAAAImXNMyU9KVXBMK0ktUnBNS0tNLikGAEF6Bs5qehXFAAAACXBIWXMAAAABAAAAAQBPJcTWAAAAWlBMVEVHcEz////////////////6+vr////////////////////////////////////////////////////////////////////////////////////////5+fn6//q8SL6lAAAAHnRSTlMALAMGGTQmMzApByMWCi0aDSAcEx0MEAkvDwQSKjTIwdSEAAABY0lEQVRYw+2Zi27DIAxFyQMMI7SQZ9tt//+bS1dNy6otGjbB6pb7A0f2BV+BhRDCh0LZevQXkVdH+JBWfTO6XFwH9zIz3z9tDrbwg4ytuy3br2FV+mq/u2QHy4X9Pq39CiKU0n4P0dIvSW5fDUjd7CeQGyDJhBFL7oCoQ0D67vS3Rzmm7UckuQBy1biiKzpZey4ydGzkho2MO2KlYSPbSIxMRRaBXnOPI7d0csgcGZ9SZQqyRFhtSq6akeOzYSN3bGSnH5is3V+LSbnH5L+MSUgck5InJiV/TErOmIzT64PHpNxjMqIPe0zur8k9Jr+SFVtMJnjT9YJrcCNjMsERs7iwEp2hjE5CTAoxtYTzLfGD+wY/11adsH8lB+qfdzk81xZTvknz2V4NTatMlNVJtwzTeeb/rv1yg+1KOazZL7eo+N7+dsX+zfdp08L+hYpci8T59oVF+09T3v3pu/3mVIRKvAFd2WuePUXqbQAAAABJRU5ErkJggg==",
+			"e": 1
+		}
+	],
+	"layers": [
+		{
+			"ddd": 0,
+			"ind": 1,
+			"ty": 3,
+			"nm": "形状图层 1",
+			"sr": 1,
+			"ks": {
+				"o": { "a": 0, "k": 100, "ix": 11 },
+				"r": {
+					"a": 1,
+					"k": [
+						{
+							"i": { "x": [0.833], "y": [0.833] },
+							"o": { "x": [0.167], "y": [0.167] },
+							"t": 0,
+							"s": [0]
+						},
+						{ "t": 149, "s": [-720] }
+					],
+					"ix": 10
+				},
+				"p": { "a": 0, "k": [197.898, 199.626, 0], "ix": 2, "l": 2 },
+				"a": { "a": 0, "k": [-12, 5, 0], "ix": 1, "l": 2 },
+				"s": { "a": 0, "k": [92.517, 92.517, 100], "ix": 6, "l": 2 }
+			},
+			"ao": 0,
+			"ip": 0,
+			"op": 150,
+			"st": 0,
+			"bm": 0
+		},
+		{
+			"ddd": 0,
+			"ind": 2,
+			"ty": 2,
+			"nm": "Rectangle 3462718133.png",
+			"cl": "png",
+			"parent": 1,
+			"refId": "image_0",
+			"sr": 1,
+			"ks": {
+				"o": { "a": 0, "k": 100, "ix": 11 },
+				"r": { "a": 0, "k": 0, "ix": 10 },
+				"p": {
+					"a": 1,
+					"k": [
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 0,
+							"s": [-8.107, -4.324, 0],
+							"to": [25.941, 0, 0],
+							"ti": [-25.941, 0, 0]
+						},
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 6,
+							"s": [147.54, -4.324, 0],
+							"to": [0, 0, 0],
+							"ti": [0, 0, 0]
+						},
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 100,
+							"s": [147.54, -4.324, 0],
+							"to": [-25.941, 0, 0],
+							"ti": [25.941, 0, 0]
+						},
+						{ "t": 106, "s": [-8.107, -4.324, 0] }
+					],
+					"ix": 2,
+					"l": 2
+				},
+				"a": { "a": 0, "k": [23.5, 66, 0], "ix": 1, "l": 2 },
+				"s": {
+					"a": 1,
+					"k": [
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 0,
+							"s": [0, 0, 100]
+						},
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 6,
+							"s": [108.088, 108.088, 100]
+						},
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 100,
+							"s": [108.088, 108.088, 100]
+						},
+						{ "t": 106, "s": [0, 0, 100] }
+					],
+					"ix": 6,
+					"l": 2
+				}
+			},
+			"ao": 0,
+			"ip": 0,
+			"op": 150,
+			"st": 0,
+			"bm": 0
+		},
+		{
+			"ddd": 0,
+			"ind": 3,
+			"ty": 2,
+			"nm": "Rectangle 3462718144.png",
+			"cl": "png",
+			"parent": 1,
+			"refId": "image_1",
+			"sr": 1,
+			"ks": {
+				"o": { "a": 0, "k": 100, "ix": 11 },
+				"r": { "a": 0, "k": 0, "ix": 10 },
+				"p": {
+					"a": 1,
+					"k": [
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 2,
+							"s": [-12.16, 14.457, 0],
+							"to": [15.312, 20.357, 0],
+							"ti": [-15.312, -20.357, 0]
+						},
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 8,
+							"s": [79.715, 136.597, 0],
+							"to": [0, 0, 0],
+							"ti": [0, 0, 0]
+						},
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 102,
+							"s": [79.715, 136.597, 0],
+							"to": [-15.312, -20.357, 0],
+							"ti": [15.312, 20.357, 0]
+						},
+						{ "t": 108, "s": [-12.16, 14.457, 0] }
+					],
+					"ix": 2,
+					"l": 2
+				},
+				"a": { "a": 0, "k": [54, 42, 0], "ix": 1, "l": 2 },
+				"s": {
+					"a": 1,
+					"k": [
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 2,
+							"s": [0, 0, 100]
+						},
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 8,
+							"s": [108.088, 108.088, 100]
+						},
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 102,
+							"s": [108.088, 108.088, 100]
+						},
+						{ "t": 108, "s": [0, 0, 100] }
+					],
+					"ix": 6,
+					"l": 2
+				}
+			},
+			"ao": 0,
+			"ip": 2,
+			"op": 152,
+			"st": 2,
+			"bm": 0
+		},
+		{
+			"ddd": 0,
+			"ind": 4,
+			"ty": 2,
+			"nm": "Rectangle 3462718155.png",
+			"cl": "png",
+			"parent": 1,
+			"refId": "image_2",
+			"sr": 1,
+			"ks": {
+				"o": { "a": 0, "k": 100, "ix": 11 },
+				"r": { "a": 0, "k": 0, "ix": 10 },
+				"p": {
+					"a": 1,
+					"k": [
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 3,
+							"s": [-16.754, 10.809, 0],
+							"to": [-10.088, 22.338, 0],
+							"ti": [10.088, -22.338, 0]
+						},
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 9,
+							"s": [-77.283, 144.838, 0],
+							"to": [0, 0, 0],
+							"ti": [0, 0, 0]
+						},
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 103,
+							"s": [-77.283, 144.838, 0],
+							"to": [10.088, -22.338, 0],
+							"ti": [-10.088, 22.338, 0]
+						},
+						{ "t": 108, "s": [-16.754, 10.809, 0] }
+					],
+					"ix": 2,
+					"l": 2
+				},
+				"a": { "a": 0, "k": [61, 31, 0], "ix": 1, "l": 2 },
+				"s": {
+					"a": 1,
+					"k": [
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 3,
+							"s": [0, 0, 100]
+						},
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 9,
+							"s": [108.088, 108.088, 100]
+						},
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 103,
+							"s": [108.088, 108.088, 100]
+						},
+						{ "t": 108, "s": [0, 0, 100] }
+					],
+					"ix": 6,
+					"l": 2
+				}
+			},
+			"ao": 0,
+			"ip": 3,
+			"op": 153,
+			"st": 3,
+			"bm": 0
+		},
+		{
+			"ddd": 0,
+			"ind": 5,
+			"ty": 2,
+			"nm": "Rectangle 3462718166.png",
+			"cl": "png",
+			"parent": 1,
+			"refId": "image_3",
+			"sr": 1,
+			"ks": {
+				"o": { "a": 0, "k": 100, "ix": 11 },
+				"r": { "a": 0, "k": 0, "ix": 10 },
+				"p": {
+					"a": 1,
+					"k": [
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 4,
+							"s": [-23.779, 14.051, 0],
+							"to": [-24.68, 0, 0],
+							"ti": [24.68, 0, 0]
+						},
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 10,
+							"s": [-171.86, 14.051, 0],
+							"to": [0, 0, 0],
+							"ti": [0, 0, 0]
+						},
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 104,
+							"s": [-171.86, 14.051, 0],
+							"to": [24.68, 0, 0],
+							"ti": [-24.68, 0, 0]
+						},
+						{ "t": 109, "s": [-23.779, 14.051, 0] }
+					],
+					"ix": 2,
+					"l": 2
+				},
+				"a": { "a": 0, "k": [24, 66.5, 0], "ix": 1, "l": 2 },
+				"s": {
+					"a": 1,
+					"k": [
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 4,
+							"s": [0, 0, 100]
+						},
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 10,
+							"s": [108.088, 108.088, 100]
+						},
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 104,
+							"s": [108.088, 108.088, 100]
+						},
+						{ "t": 109, "s": [0, 0, 100] }
+					],
+					"ix": 6,
+					"l": 2
+				}
+			},
+			"ao": 0,
+			"ip": 4,
+			"op": 154,
+			"st": 4,
+			"bm": 0
+		},
+		{
+			"ddd": 0,
+			"ind": 6,
+			"ty": 2,
+			"nm": "Rectangle 3462718177.png",
+			"cl": "png",
+			"parent": 1,
+			"refId": "image_4",
+			"sr": 1,
+			"ks": {
+				"o": { "a": 0, "k": 100, "ix": 11 },
+				"r": { "a": 0, "k": 0, "ix": 10 },
+				"p": {
+					"a": 1,
+					"k": [
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 5,
+							"s": [-16.754, -1.081, 0],
+							"to": [-14.412, -20.897, 0],
+							"ti": [14.412, 20.897, 0]
+						},
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 11,
+							"s": [-103.224, -126.463, 0],
+							"to": [0, 0, 0],
+							"ti": [0, 0, 0]
+						},
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 105,
+							"s": [-103.224, -126.463, 0],
+							"to": [14.412, 20.897, 0],
+							"ti": [-14.412, -20.897, 0]
+						},
+						{ "t": 110, "s": [-16.754, -1.081, 0] }
+					],
+					"ix": 2,
+					"l": 2
+				},
+				"a": { "a": 0, "k": [55, 40.5, 0], "ix": 1, "l": 2 },
+				"s": {
+					"a": 1,
+					"k": [
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 5,
+							"s": [0, 0, 100]
+						},
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 11,
+							"s": [108.088, 108.088, 100]
+						},
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 105,
+							"s": [108.088, 108.088, 100]
+						},
+						{ "t": 110, "s": [0, 0, 100] }
+					],
+					"ix": 6,
+					"l": 2
+				}
+			},
+			"ao": 0,
+			"ip": 5,
+			"op": 155,
+			"st": 5,
+			"bm": 0
+		},
+		{
+			"ddd": 0,
+			"ind": 7,
+			"ty": 2,
+			"nm": "Rectangle 3462718188.png",
+			"cl": "png",
+			"parent": 1,
+			"refId": "image_5",
+			"sr": 1,
+			"ks": {
+				"o": { "a": 0, "k": 100, "ix": 11 },
+				"r": { "a": 0, "k": 0, "ix": 10 },
+				"p": {
+					"a": 1,
+					"k": [
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 6,
+							"s": [-11.349, -1.081, 0],
+							"to": [11.349, -22.158, 0],
+							"ti": [-11.349, 22.158, 0]
+						},
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 12,
+							"s": [56.746, -134.029, 0],
+							"to": [0, 0, 0],
+							"ti": [0, 0, 0]
+						},
+						{
+							"i": { "x": 0.833, "y": 0.833 },
+							"o": { "x": 0.167, "y": 0.167 },
+							"t": 106,
+							"s": [56.746, -134.029, 0],
+							"to": [-11.349, 22.158, 0],
+							"ti": [11.349, -22.158, 0]
+						},
+						{ "t": 111, "s": [-11.349, -1.081, 0] }
+					],
+					"ix": 2,
+					"l": 2
+				},
+				"a": { "a": 0, "k": [60, 31.5, 0], "ix": 1, "l": 2 },
+				"s": {
+					"a": 1,
+					"k": [
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 6,
+							"s": [0, 0, 100]
+						},
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 12,
+							"s": [108.088, 108.088, 100]
+						},
+						{
+							"i": { "x": [0.833, 0.833, 0.833], "y": [0.833, 0.833, 0.833] },
+							"o": { "x": [0.167, 0.167, 0.167], "y": [0.167, 0.167, 0.167] },
+							"t": 106,
+							"s": [108.088, 108.088, 100]
+						},
+						{ "t": 111, "s": [0, 0, 100] }
+					],
+					"ix": 6,
+					"l": 2
+				}
+			},
+			"ao": 0,
+			"ip": 6,
+			"op": 156,
+			"st": 6,
+			"bm": 0
+		}
+	],
+	"markers": []
+}

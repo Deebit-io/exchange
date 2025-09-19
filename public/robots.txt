@@ -1,0 +1,22 @@
+User-agent: *
+Disallow: /Auth/
+Disallow: /admin/
+Disallow: /api/
+Disallow: /dashboard/
+Disallow: /stfuture/
+Allow: /
+
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: PerplexityBot
+Disallow: /Auth/
+Disallow: /admin/
+Disallow: /api/
+Disallow: /dashboard/
+Disallow: /stfuture/
+Allow: /
+
+Sitemap: https://deebit.com/sitemap.xml

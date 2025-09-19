@@ -1,0 +1,52 @@
+/*300字体*/
+/* @font-face {
+	font-family: 'HarmonyOS Sans SC Light';
+	src:
+		url('./HarmonyOS_Sans_SC_Light.woff2') format('woff2'),
+		url('./HarmonyOS_Sans_SC_Light.ttf') format('truetype'),
+		url('./HarmonyOS_Sans_SC_Light.woff') format('woff');
+} */
+/*400字体*/
+/* @font-face {
+	font-family: 'HarmonyOS Sans SC Regular';
+	src:
+		url('./HarmonyOS_Sans_SC_Regular.woff2') format('woff2'),
+		url('./HarmonyOS_Sans_SC_Regular.woff') format('woff'),
+		url('./HarmonyOS_Sans_SC_Regular.ttf') format('truetype');
+} */
+/*500字体*/
+/* @font-face {
+	font-family: 'HarmonyOS Sans SC Medium';
+	src:
+		url('./HarmonyOS_Sans_SC_Medium.woff2') format('woff2'),
+		url('./HarmonyOS_Sans_SC_Medium.woff') format('woff'),
+		url('./HarmonyOS_Sans_SC_Medium.ttf') format('truetype');
+} */
+
+/*700字体*/
+/* @font-face {
+	font-family: 'HarmonyOS Sans SC Bold';
+	src:
+		url('./HarmonyOS_Sans_SC_Bold.woff2') format('woff2'),
+		url('./HarmonyOS_Sans_SC_Bold.woff') format('woff'),
+		url('./HarmonyOS_Sans_SC_Bold.ttf') format('truetype');
+} */
+
+/*F37 Judge 字体*/
+
+@font-face {
+	font-family: 'F37 Judge';
+	src:
+			url('./F37Judge-Bold.woff') format('woff'),
+			url('./F37Judge-Bold.ttf') format('ttf'),
+			url('./F37Judge-Bold.eot') format('eot');
+}
+
+/*MonaSans-ExtraBold 字体*/
+
+@font-face {
+	font-family: 'MonaSans-ExtraBold';
+	src:
+			url('./MonaSans-ExtraBold.ttf') format('ttf'),
+			url('./MonaSans-ExtraBold.woff') format('woff');
+}
